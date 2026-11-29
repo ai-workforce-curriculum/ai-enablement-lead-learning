@@ -35,7 +35,7 @@ Walk each factor from [Chapter 05](../05-opt-in-vs-mandate.md) in order. For eac
 
 #### 2a. Factor 1 — External accountability
 
-Regulatory, contractual, or safety implications. Cite the specific regulation or contractual clause if applicable. For regulated industries (banking, pharma, healthcare, insurance), be specific about jurisdiction — the EU AI Act Article 4 reading from [mod-101 Chapter 05](../../mod-101-role-and-the-org-wide-enablement-operating-model/05-eu-ai-act-article-4-and-the-literacy-floor.md) applies if the organization touches the EU; for US-anchored cases, name any federal-agency guidance (e.g., CFPB, FDA, OCC) that touches the workflow. <!-- needs-research: cite the specific CFPB / OCC / FDA guidance documents relevant to the chosen case as of 2026-11. -->
+Regulatory, contractual, or safety implications. Cite the specific regulation or contractual clause if applicable. For regulated industries (banking, pharma, healthcare, insurance), be specific about jurisdiction — the EU AI Act Article 4 reading from [mod-101 Chapter 05](../../mod-101-role-and-the-org-wide-enablement-operating-model/05-eu-ai-act-article-4-and-the-literacy-floor.md) applies if the organization touches the EU; for US-anchored cases, name any federal-agency guidance that touches the workflow (e.g., CFPB Circular 2023-03 on AI adverse-action notices, OCC Bulletin 2026-13 / SR 26-2 interagency model-risk guidance, FDA's December 2024 final guidance on predetermined change control plans for AI-enabled device software functions).
 
 #### 2b. Factor 2 — Behaviour-change magnitude
 

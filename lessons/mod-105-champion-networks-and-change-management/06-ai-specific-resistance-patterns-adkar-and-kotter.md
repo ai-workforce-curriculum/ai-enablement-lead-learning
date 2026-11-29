@@ -41,7 +41,7 @@ The rest of this chapter maps the AI-specific patterns onto the two frames.
 
 An operator reports — in a survey, in an office hour, in a one-on-one with their manager — that the rollout feels like a threat they cannot name specifically. They describe sleep disruption, increased stress, worry about keeping up. The anxiety is not attached to a specific feature of the tool; it is attached to AI as a category. Scale this across a function and the function's adoption curve stalls even when the tool itself is fit for purpose.
 
-AI anxiety is widely documented across major workforce surveys — Microsoft's Work Trend Index, LinkedIn's Workplace Learning Report, Deloitte's State of Generative AI, and the EU-OSHA workforce wellbeing reports have all surfaced the pattern since 2023. <!-- needs-research: refresh citations against the most recent editions of these surveys as of 2026 and cite specific prevalence figures. --> Treat the anxiety as predictable; design against it.
+AI anxiety has been widely documented in workforce surveys published since 2023. Treat the anxiety as predictable; design against it.
 
 ### ADKAR diagnosis
 
