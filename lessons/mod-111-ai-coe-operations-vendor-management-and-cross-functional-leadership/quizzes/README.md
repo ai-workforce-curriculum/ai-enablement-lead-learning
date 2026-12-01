@@ -1,3 +1,7 @@
-# AI CoE Operations, Vendor Management, and Cross-Functional Leadership quizzes
+# Quizzes for mod-111 — AI CoE Operations, Vendor Management, and Cross-Functional Leadership
 
-Authored under the autonomous fill-in loop.
+Multiple-choice checks for understanding of the operating loop at steady state, the service catalog, the three written operational instruments, the vendor portfolio, the quarterly cross-functional ritual, the org-wide champions community of practice, and the credentials portfolio. Answer keys are at the bottom of each quiz and point back to the specific chapter sections the question is grounded in.
+
+## Available quizzes
+
+- [Quiz 01 — AI CoE Operations, Vendor Management, and Cross-Functional Leadership](quiz-01-ai-coe-operations-vendor-management-and-cross-functional-leadership.md) — 11 multiple-choice questions, 25–30 minutes. Covers every chapter: the Monday–Thursday–Friday operating loop and the three failure modes (Chapter 01); the six-slot catalog, the baseline-requiring intake form, and the three-step Monday triage (Chapter 02); the decision log, the misses-first status report, the forward-looking risk register, and the two drifts (Chapter 03); the four vendor archetypes, the six-question screening gate, the three-state certification discipline, and the locked-in-primary-vendor failure mode (Chapter 04); the four quarterly ritual surfaces, the Week 4 / Week 5 / Week 6 sequence, and the council-becomes-a-status-meeting failure mode (Chapter 05); the one-page charter, the four health metrics, and the two drifts of the community of practice (Chapter 06); and the five-position credentials portfolio with calibrated depth plus the two drifts it prevents (Chapter 07). Each question is an applied scenario, not a recall check; the answer-key explanations cite the specific chapter section the question grounds in.
